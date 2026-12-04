@@ -57,6 +57,7 @@ Coordenadoria Geral de Tecnologia da Informação.
 - Documentação de projetos
 
 **CASANOVA-SA Imóveis** · atual
+
 Organização de planilhas, tratamento de dados e documentação.
 
 ---
