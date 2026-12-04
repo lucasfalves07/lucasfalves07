@@ -141,7 +141,7 @@ Transforma perguntas de negócio em linguagem natural em scripts SQL e ABAP CDS 
 
 ### Experiência
 
-**Estagiário em Gestão de Projetos de TI** · Defensoria Pública do Estado de São Paulo · ago/2026 – nov/2026
+**Estagiário em Gestão de Projetos de TI · Defensoria Pública do Estado de São Paulo** · ago/2026 – nov/2026
 Coordenadoria Geral de Tecnologia da Informação.
 
 - Acompanhamento de cronogramas dos projetos de TI
