@@ -18,8 +18,6 @@ Bacharelado em Sistemas de Informação (6º semestre) · Instituto Mauá de Tec
 Construo ferramentas que resolvem problemas reais, de IA aplicada a dados corporativos até segurança contra golpes digitais. Atuo na CASANOVA-SA Imóveis com organização de planilhas, dados e documentação, e estagiei em Gestão de Projetos de TI na Defensoria Pública de SP.
 
 - 🔎 Procurando **estágio em TI, dados ou IA**
-- 🌎 Inglês intermediário
-
 ---
 
 ### Projeto em destaque: [Fisga](https://github.com/lucasfalves07/Fisga)
